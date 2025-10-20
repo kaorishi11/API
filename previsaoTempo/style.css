@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+header {
+  background-color: #0082ca;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 40px;
+  color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+header h1 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin: 0;
+}
+.pesquisa {
+  display: flex;
+  align-items: center;
+  max-width: 700px;
+  flex: 1;
+}
+#buscarBtn {
+  background-color: #005f9e;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin-left: -100px;
+  border-radius: 0 30px 30px 0;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+#buscarBtn:hover {
+  background-color: #004a7c;
+}
+#cidadeInput {
+  flex: 1;
+  max-width: 600px;
+  margin: 0 40px;
+  padding: 10px 20px 10px 40px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  background: #fff url('https://cdn-icons-png.flaticon.com/512/622/622669.png') no-repeat 12px center;
+  background-size: 18px;
+  color: #333;
+  transition: box-shadow 0.3s ease;
+}
+#cidadeInput:focus {
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 130, 202, 0.5);
+}
+header a {
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid #fff;
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+header a:hover {
+  background-color: #fff;
+  color: #0082ca;
+}
+#container {
+  margin: 40px auto;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 800px;
+  padding: 30px;
+  color: #333;
+}
+.escondido {
+  display: none;
+}
+.main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+.temp {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.temp img {
+  width: 80px;
+  height: 80px;
+}
+#temperatura {
+  font-size: 3.5rem;
+  color: #0082ca;
+  font-weight: bold;
+  margin: 0;
+}
+.destaques {
+  margin-top: 1.5rem;
+}
+.destaques h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #0082ca;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+.card {
+  background-color: #f7f9fb;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+.card h2 {
+  color: #0082ca;
+  font-size: 1.4rem;
+  margin: 0.5rem 0 0;
+}

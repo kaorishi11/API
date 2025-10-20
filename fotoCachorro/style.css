@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+header {
+  background-color: #e86824;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 40px;
+  color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+header h1 {
+  font-size: 2rem;
+  font-weight: 900;
+  font-family: 'Times New Roman', Times, serif;
+  margin: 0;
+}
+header a {
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid #fff;
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+header a:hover {
+  background-color: #fff;
+  color: #ce7346;
+}
+h2{
+    text-align: center;
+    margin-top: 50px;
+    color: #333;
+}
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 40px 40px;
+  margin: 10px 40px 40px 50px;
+}
+.fotoCachorro {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.foto-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease; 
+  border: 3px solid transparent;
+}
+.foto-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  border: 3px solid #e86824;
+}

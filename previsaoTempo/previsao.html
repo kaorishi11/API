@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Previsão do Tempo</title>
+    <script src="previsao.js" defer></script>
+    <link rel="stylesheet" href="../previsaoTempo/style.css">
+</head>
+<body>
+    <header>
+        <h1>Previsão do Tempo</h1>
+        <div class="pesquisa">
+            <input type="text" id="cidadeInput" placeholder="Busque por uma cidade...">
+            <button id="buscarBtn">Buscar →</button>
+        </div>
+        <a href="../index.html">Voltar</a>
+    </header>
+
+    <main id="container" class="escondido">
+        <section class="main">
+            <div class="temp">
+                <img id="iconeClima" alt="Ícone do clima">
+                <div>
+                <h2 id="cidade"></h2>
+                <p id="descricao"></p>
+                </div>
+            </div>
+            <h1 id="temperatura"></h1>
+        </section>
+
+        <section class="destaques">
+            <h3>Destaques de hoje</h3>
+            <div class="cards">
+                <div class="card"><p>Sensação</p><h2 id="sensacao"></h2></div>
+                <div class="card"><p>Umidade</p><h2 id="umidade"></h2></div>
+                <div class="card"><p>Vento</p><h2 id="vento"></h2></div>
+                <div class="card"><p>Pressão</p><h2 id="pressao"></h2></div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
